@@ -1,0 +1,8 @@
+langgraph
+langchain
+langchain-community
+langchain-core
+rank-bm25
+psycopg2-binary
+pymongo
+certifi
